@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Book Details · Indira Publishers and Book Distributors</title>
+<meta name="description" content="Title details, description and table of contents from the Indira Publishers catalogue.">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="top"><div class="wrap"><span>✉ <a data-mail="infoEmail" data-site="infoEmail"></a> &nbsp;·&nbsp; ☎ <a data-tel data-site="phone"></a></span><span><a href="publish.html">For Authors</a> &nbsp;·&nbsp; <a href="cart.html">Cart (<span data-cart-count>0</span>)</a></span></div></div>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="Indira Publishers home"><svg viewBox="500 85 200 185" aria-hidden="true"><circle cx="600" cy="114" r="22" fill="#f5a623"/><path fill="var(--head)" d="M516 138l79 18v103l-79-19zM606 156l79-18v102l-79 19z"/></svg><span><b>INDIRA</b><small>PUBLISHERS</small></span></a>
+<button id="burger" aria-label="Menu">☰</button>
+<nav id="nav"><a href="index.html">Home</a><a href="catalogue.html">Catalogue</a><a href="about.html">About Us</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a><a class="cartlink" href="cart.html">Cart <span class="badge" data-cart-count data-hide-zero>0</span></a><a class="btn a" href="catalogue.html">Browse Books</a></nav>
+</div></header>
+
+<div class="banner" style="padding:28px 0 26px"><div class="wrap"><div class="crumb" id="crumb"><a href="index.html">Home</a> <span>›</span> <a href="catalogue.html">Catalogue</a></div></div></div>
+<main><section style="padding-top:48px"><div class="wrap" id="detail"></div>
+<div class="wrap" id="related-wrap" style="margin-top:72px"><div class="eyebrow">You May Also Like</div><h2>Related Titles</h2><div class="grid books" id="related" style="margin-top:26px"></div></div>
+</section></main>
+
+<footer><div class="wrap"><div class="grid">
+<div><h4>Indira Publishers and Book Distributors</h4><p>An academic and educational publishing house. We publish carefully edited textbooks, practice books and workbooks, and distribute them to schools, colleges, libraries and readers across India.</p><p data-site="address"></p></div>
+<div><h4>Catalogue</h4><a href="catalogue.html">All Titles</a><a href="catalogue.html?collection=Higher%20Education">Higher Education</a><a href="catalogue.html?collection=School%20Education">School Education</a><a href="catalogue.html?collection=Test%20Prep">Test Prep</a><a href="catalogue.html?collection=Academic%20Self-Help">Academic Self-Help</a></div>
+<div><h4>Company</h4><a href="about.html">About Us</a><a href="about.html#network">Our Network</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a></div>
+<div><h4>Help</h4><a href="cart.html">Cart &amp; Checkout</a><a href="policies.html#shipping">Shipping &amp; Returns</a><a href="policies.html#privacy">Privacy Policy</a><a href="policies.html#terms">Terms &amp; Conditions</a></div>
+</div><div class="copy"><span>© <span data-site="year"></span> Indira Publishers and Book Distributors. All rights reserved.</span><span>All prices in Indian Rupees (INR), inclusive of applicable taxes.</span></div></div></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/catalogue.js"></script>
+<script src="assets/js/app.js"></script>
+
+<script>
+(function(){var IP=window.IP,b=IP.byId(IP.param('id'))||IP.BOOKS[0];var d=IP.$('#detail');
+if(!b){d.innerHTML='<div class="empty">This title could not be found. <a href="catalogue.html">Return to the catalogue</a>.</div>';IP.$('#related-wrap').remove();return}
+document.title=b.title+' · Indira Publishers and Book Distributors';
+IP.$('#crumb').insertAdjacentHTML('beforeend',' <span>›</span> <a href="catalogue.html?collection='+encodeURIComponent(b.collection)+'">'+IP.esc(b.collection)+'</a> <span>›</span> '+IP.esc(b.title));
+var meta=[['Catalogue ID',b.id],['ISBN-13',b.isbn||'To be assigned'],['Collection',b.collection],['Subject',b.subject],['Audience',b.audience],['Language',b.language],['Binding',b.binding],['Pages (approx.)',b.pages],['Publication year',b.year],['Status',b.status]];
+d.innerHTML='<div class="detail"><div class="cover-lg rv"><img src="'+b.cover+'" alt="Cover of '+IP.esc(b.title)+'" width="800" height="1200"></div>'+
+'<div class="rv"><div class="eyebrow">'+IP.esc(b.collection)+' · '+IP.esc(b.subject)+'</div><h1>'+IP.esc(b.title)+'</h1><p class="subtitle">'+IP.esc(b.subtitle)+'</p><p class="by">by <b>'+IP.esc(b.author)+'</b> &nbsp;·&nbsp; <span class="status">'+IP.esc(b.status)+'</span></p>'+
+'<p>'+IP.esc(b.description)+'</p>'+
+'<div class="buy"><div class="price">'+IP.money(b.price)+'<small>Inclusive of taxes · '+IP.esc(b.binding)+'</small></div><div class="qty"><button type="button" id="dec" aria-label="Decrease">−</button><input id="qty" type="number" min="1" max="99" value="1" aria-label="Quantity"><button type="button" id="inc" aria-label="Increase">+</button></div><button class="btn a" data-add="'+b.id+'">Add to Cart</button><a class="btn g" href="cart.html">View Cart</a></div>'+
+'<h3 class="sec-h">Bibliographic Details</h3><dl class="meta">'+meta.map(function(m){return '<div><dt>'+m[0]+'</dt><dd>'+IP.esc(m[1])+'</dd></div>'}).join('')+'</dl>'+
+'<h3 class="sec-h">Table of Contents</h3><ol class="toc">'+b.toc.map(function(t){return '<li>'+IP.esc(t)+'</li>'}).join('')+'</ol>'+
+'<p class="note" style="margin-top:28px">Inspection copies are available to faculty for course adoption. <a href="contact.html" style="color:var(--amber);font-weight:600">Request an inspection copy →</a></p></div></div>';
+IP.$('#inc').onclick=function(){var q=IP.$('#qty');q.value=Math.min(99,(+q.value||1)+1)};IP.$('#dec').onclick=function(){var q=IP.$('#qty');q.value=Math.max(1,(+q.value||1)-1)};
+var rel=IP.BOOKS.filter(function(x){return x.id!==b.id&&(x.subject===b.subject||x.collection===b.collection)}).sort(function(x,y){return (y.subject===b.subject)-(x.subject===b.subject)}).slice(0,4);
+IP.$('#related').innerHTML=rel.map(function(x){return IP.bookCard(x)}).join('');
+IP.$$('.rv').forEach(function(el){el.classList.add('in')});
+})();
+</script>
+</body></html>

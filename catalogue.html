@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Catalogue · Indira Publishers and Book Distributors</title>
+<meta name="description" content="Browse every title published by Indira Publishers: higher education textbooks, school practice books, test preparation and academic self-help workbooks.">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="top"><div class="wrap"><span>✉ <a data-mail="infoEmail" data-site="infoEmail"></a> &nbsp;·&nbsp; ☎ <a data-tel data-site="phone"></a></span><span><a href="publish.html">For Authors</a> &nbsp;·&nbsp; <a href="cart.html">Cart (<span data-cart-count>0</span>)</a></span></div></div>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="Indira Publishers home"><svg viewBox="500 85 200 185" aria-hidden="true"><circle cx="600" cy="114" r="22" fill="#f5a623"/><path fill="var(--head)" d="M516 138l79 18v103l-79-19zM606 156l79-18v102l-79 19z"/></svg><span><b>INDIRA</b><small>PUBLISHERS</small></span></a>
+<button id="burger" aria-label="Menu">☰</button>
+<nav id="nav"><a href="index.html">Home</a><a href="catalogue.html">Catalogue</a><a href="about.html">About Us</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a><a class="cartlink" href="cart.html">Cart <span class="badge" data-cart-count data-hide-zero>0</span></a><a class="btn a" href="catalogue.html">Browse Books</a></nav>
+</div></header>
+<div class="banner"><div class="wrap"><div class="crumb"><a href="index.html">Home</a> <span>›</span> Catalogue</div><h1>Book Catalogue</h1><p>Browse the complete list of titles. Filter by collection or subject, search by title or author, and add books directly to your cart.</p></div></div>
+<main><section style="padding-top:48px"><div class="wrap catalog">
+<aside class="filters" id="filters">
+<h3>Filter</h3>
+<fieldset><legend>Collection</legend><div id="f-coll"></div></fieldset>
+<fieldset><legend>Subject</legend><div id="f-subj"></div></fieldset>
+<button class="btn g sm full" id="f-clear">Clear all filters</button>
+</aside>
+<div>
+<div class="toolbar">
+<div class="search" style="flex:1;min-width:220px"><input id="q" type="search" placeholder="Search by title, author or subject"></div>
+<label style="display:flex;align-items:center;gap:8px;font-weight:500">Sort <select id="sort"><option value="id">Catalogue order</option><option value="title">Title A–Z</option><option value="author">Author A–Z</option><option value="plo">Price: low to high</option><option value="phi">Price: high to low</option></select></label>
+</div>
+<div class="chips" id="chips"></div>
+<p class="toolbar cnt" id="cnt"></p>
+<div class="grid books" id="list"></div>
+</div>
+</div></section></main>
+
+<footer><div class="wrap"><div class="grid">
+<div><h4>Indira Publishers and Book Distributors</h4><p>An academic and educational publishing house. We publish carefully edited textbooks, practice books and workbooks, and distribute them to schools, colleges, libraries and readers across India.</p><p data-site="address"></p></div>
+<div><h4>Catalogue</h4><a href="catalogue.html">All Titles</a><a href="catalogue.html?collection=Higher%20Education">Higher Education</a><a href="catalogue.html?collection=School%20Education">School Education</a><a href="catalogue.html?collection=Test%20Prep">Test Prep</a><a href="catalogue.html?collection=Academic%20Self-Help">Academic Self-Help</a></div>
+<div><h4>Company</h4><a href="about.html">About Us</a><a href="about.html#network">Our Network</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a></div>
+<div><h4>Help</h4><a href="cart.html">Cart &amp; Checkout</a><a href="policies.html#shipping">Shipping &amp; Returns</a><a href="policies.html#privacy">Privacy Policy</a><a href="policies.html#terms">Terms &amp; Conditions</a></div>
+</div><div class="copy"><span>© <span data-site="year"></span> Indira Publishers and Book Distributors. All rights reserved.</span><span>All prices in Indian Rupees (INR), inclusive of applicable taxes.</span></div></div></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/catalogue.js"></script>
+<script src="assets/js/app.js"></script>
+
+<script>
+(function(){var IP=window.IP,B=IP.BOOKS,C=window.COLLECTIONS;
+var st={coll:[],subj:[],q:'',sort:'id'};
+var pc=IP.param('collection');if(pc)st.coll=[pc];var ps=IP.param('subject');if(ps)st.subj=[ps];st.q=IP.param('q')||'';
+function counts(k){var m={};B.forEach(function(b){m[b[k]]=(m[b[k]]||0)+1});return m}
+function chk(k,vals,sel){var m=counts(k);return vals.map(function(v){return '<label class="chk"><input type="checkbox" data-k="'+k+'" value="'+IP.esc(v)+'"'+(sel.indexOf(v)>-1?' checked':'')+'><span>'+IP.esc(v)+'</span><em>'+m[v]+'</em></label>'}).join('')}
+function renderFilters(){IP.$('#f-coll').innerHTML=chk('collection',C.map(function(c){return c.key}),st.coll);
+var subs=Object.keys(counts('subject')).sort();IP.$('#f-subj').innerHTML=chk('subject',subs,st.subj)}
+function apply(){var q=st.q.toLowerCase();var r=B.filter(function(b){
+ if(st.coll.length&&st.coll.indexOf(b.collection)<0)return false;if(st.subj.length&&st.subj.indexOf(b.subject)<0)return false;
+ if(q&&(b.title+' '+b.subtitle+' '+b.author+' '+b.subject+' '+b.audience+' '+b.id).toLowerCase().indexOf(q)<0)return false;return true});
+ var s=st.sort;r.sort(function(a,b){if(s==='title')return a.title.localeCompare(b.title);if(s==='author')return a.author.localeCompare(b.author);if(s==='plo')return a.price-b.price;if(s==='phi')return b.price-a.price;return a.id.localeCompare(b.id)});
+ IP.$('#cnt').textContent='Showing '+r.length+' of '+B.length+' titles';
+ IP.$('#list').innerHTML=r.length?r.map(function(b){return IP.bookCard(b)}).join(''):'<div class="empty" style="grid-column:1/-1">No titles match your search. Try a different keyword or clear the filters.</div>';
+ IP.$('#chips').innerHTML=st.coll.map(function(v){return '<button class="chip" data-k="collection" data-v="'+IP.esc(v)+'">'+IP.esc(v)+'</button>'}).concat(st.subj.map(function(v){return '<button class="chip" data-k="subject" data-v="'+IP.esc(v)+'">'+IP.esc(v)+'</button>'})).join('');
+ var u=new URL(location.href);u.search='';if(st.coll.length===1)u.searchParams.set('collection',st.coll[0]);if(st.subj.length===1)u.searchParams.set('subject',st.subj[0]);if(st.q)u.searchParams.set('q',st.q);history.replaceState(null,'',u);
+ IP.$$('.chk input').forEach(function(i){i.checked=(i.dataset.k==='collection'?st.coll:st.subj).indexOf(i.value)>-1})}
+IP.$('#filters').addEventListener('change',function(e){var i=e.target;if(i.type!=='checkbox')return;var arr=i.dataset.k==='collection'?st.coll:st.subj;var ix=arr.indexOf(i.value);if(i.checked&&ix<0)arr.push(i.value);if(!i.checked&&ix>-1)arr.splice(ix,1);apply()});
+IP.$('#chips').onclick=function(e){var c=e.target.closest('.chip');if(!c)return;var arr=c.dataset.k==='collection'?st.coll:st.subj;arr.splice(arr.indexOf(c.dataset.v),1);apply()};
+IP.$('#f-clear').onclick=function(){st.coll=[];st.subj=[];st.q='';IP.$('#q').value='';apply()};
+IP.$('#q').value=st.q;IP.$('#q').oninput=function(){st.q=this.value;apply()};
+IP.$('#sort').onchange=function(){st.sort=this.value;apply()};
+renderFilters();apply();
+})();
+</script>
+</body></html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact · Indira Publishers and Book Distributors</title>
+<meta name="description" content="Contact Indira Publishers and Book Distributors for orders, inspection copies, trade enquiries and author proposals.">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="top"><div class="wrap"><span>✉ <a data-mail="infoEmail" data-site="infoEmail"></a> &nbsp;·&nbsp; ☎ <a data-tel data-site="phone"></a></span><span><a href="publish.html">For Authors</a> &nbsp;·&nbsp; <a href="cart.html">Cart (<span data-cart-count>0</span>)</a></span></div></div>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="Indira Publishers home"><svg viewBox="500 85 200 185" aria-hidden="true"><circle cx="600" cy="114" r="22" fill="#f5a623"/><path fill="var(--head)" d="M516 138l79 18v103l-79-19zM606 156l79-18v102l-79 19z"/></svg><span><b>INDIRA</b><small>PUBLISHERS</small></span></a>
+<button id="burger" aria-label="Menu">☰</button>
+<nav id="nav"><a href="index.html">Home</a><a href="catalogue.html">Catalogue</a><a href="about.html">About Us</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a><a class="cartlink" href="cart.html">Cart <span class="badge" data-cart-count data-hide-zero>0</span></a><a class="btn a" href="catalogue.html">Browse Books</a></nav>
+</div></header>
+<div class="banner"><div class="wrap"><div class="crumb"><a href="index.html">Home</a> <span>›</span> Contact</div><h1>Get in Touch</h1><p>Orders, inspection copies, trade terms and general enquiries.</p></div></div>
+<main>
+<section><div class="wrap"><div class="grid contact">
+<div class="rv"><div class="eyebrow">Contact</div><h2>Indira Publishers and Book Distributors</h2>
+<dl style="margin:0">
+<dt>Registered office</dt><dd data-site="address"></dd>
+<dt>E-mail</dt><dd><a data-mail="infoEmail" data-site="infoEmail"></a><br><span class="note">Orders: </span><a data-mail="adminEmail" data-site="adminEmail"></a></dd>
+<dt>Phone / WhatsApp</dt><dd><a data-tel data-site="phone"></a></dd>
+<dt>Office hours</dt><dd data-site="hours"></dd>
+<dt>Social</dt><dd id="social"></dd>
+</dl>
+<div class="grid" style="grid-template-columns:1fr 1fr;margin-top:32px;gap:14px">
+<div class="pil"><h3 style="font-size:16px">Booksellers &amp; Distributors</h3><p>Write to us for trade terms and the current price list.</p></div>
+<div class="pil"><h3 style="font-size:16px">Faculty</h3><p>Request an inspection copy of any title for course adoption.</p></div>
+</div>
+</div>
+<div class="card rv"><h3>Send a Message</h3>
+<form id="cform" novalidate>
+<label>Your name *<input name="name" required autocomplete="name"></label>
+<div class="row2"><label>E-mail *<input name="email" type="email" required autocomplete="email"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label></div>
+<label>Subject *<select name="subject" required><option value="">Select…</option><option>Order enquiry</option><option>Inspection copy request</option><option>Trade / distribution enquiry</option><option>Institutional purchase</option><option>Author proposal</option><option>Other</option></select></label>
+<label>Message *<textarea name="message" rows="5" required></textarea></label>
+<p class="note" id="cerr" style="color:var(--bad);display:none;margin:0"></p>
+<button class="btn a" type="submit">Send Message</button>
+</form></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><div class="grid">
+<div><h4>Indira Publishers and Book Distributors</h4><p>An academic and educational publishing house. We publish carefully edited textbooks, practice books and workbooks, and distribute them to schools, colleges, libraries and readers across India.</p><p data-site="address"></p></div>
+<div><h4>Catalogue</h4><a href="catalogue.html">All Titles</a><a href="catalogue.html?collection=Higher%20Education">Higher Education</a><a href="catalogue.html?collection=School%20Education">School Education</a><a href="catalogue.html?collection=Test%20Prep">Test Prep</a><a href="catalogue.html?collection=Academic%20Self-Help">Academic Self-Help</a></div>
+<div><h4>Company</h4><a href="about.html">About Us</a><a href="about.html#network">Our Network</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a></div>
+<div><h4>Help</h4><a href="cart.html">Cart &amp; Checkout</a><a href="policies.html#shipping">Shipping &amp; Returns</a><a href="policies.html#privacy">Privacy Policy</a><a href="policies.html#terms">Terms &amp; Conditions</a></div>
+</div><div class="copy"><span>© <span data-site="year"></span> Indira Publishers and Book Distributors. All rights reserved.</span><span>All prices in Indian Rupees (INR), inclusive of applicable taxes.</span></div></div></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/catalogue.js"></script>
+<script src="assets/js/app.js"></script>
+
+<script>
+(function(){var s=SITE.social,h=[];Object.keys(s).forEach(function(k){h.push('<a href="'+s[k]+'" target="_blank" rel="noopener" style="color:var(--amber);font-weight:600">'+k.charAt(0).toUpperCase()+k.slice(1)+'</a>')});IP.$('#social').innerHTML=h.join(' · ');
+IP.$('#cform').onsubmit=function(e){e.preventDefault();var err=IP.$('#cerr');if(!this.checkValidity()){err.textContent='Please complete the required fields.';err.style.display='';return}err.style.display='none';
+IP.mailForm(this,SITE.infoEmail,'Website enquiry: '+this.elements.subject.value,[['Name','name'],['E-mail','email'],['Phone','phone'],['Subject','subject'],['Message','message']]);IP.toast('Your e-mail application should now be open. Press Send to deliver your message.')}})();
+</script>
+</body></html>

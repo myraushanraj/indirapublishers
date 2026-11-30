@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cart & Checkout · Indira Publishers and Book Distributors</title>
+<meta name="description" content="Review your cart and place an order with Indira Publishers and Book Distributors.">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="top"><div class="wrap"><span>✉ <a data-mail="infoEmail" data-site="infoEmail"></a> &nbsp;·&nbsp; ☎ <a data-tel data-site="phone"></a></span><span><a href="publish.html">For Authors</a> &nbsp;·&nbsp; <a href="cart.html">Cart (<span data-cart-count>0</span>)</a></span></div></div>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="Indira Publishers home"><svg viewBox="500 85 200 185" aria-hidden="true"><circle cx="600" cy="114" r="22" fill="#f5a623"/><path fill="var(--head)" d="M516 138l79 18v103l-79-19zM606 156l79-18v102l-79 19z"/></svg><span><b>INDIRA</b><small>PUBLISHERS</small></span></a>
+<button id="burger" aria-label="Menu">☰</button>
+<nav id="nav"><a href="index.html">Home</a><a href="catalogue.html">Catalogue</a><a href="about.html">About Us</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a><a class="cartlink" href="cart.html">Cart <span class="badge" data-cart-count data-hide-zero>0</span></a><a class="btn a" href="catalogue.html">Browse Books</a></nav>
+</div></header>
+<div class="banner"><div class="wrap"><div class="crumb"><a href="index.html">Home</a> <span>›</span> Cart</div><h1>Cart &amp; Checkout</h1><p>Review the titles in your cart, then complete the order form. Our team confirms every order by e-mail with payment and dispatch details.</p></div></div>
+<main><section style="padding-top:48px"><div class="wrap">
+<div id="empty" class="empty" style="display:none"><h3 style="margin-bottom:8px">Your cart is empty</h3><p>Browse the catalogue and add the titles you need.</p><a class="btn a" href="catalogue.html">Browse the Catalogue</a></div>
+<div id="cartgrid" class="cartgrid">
+<div>
+<table class="ctable"><thead><tr><th>Title</th><th>Price</th><th>Quantity</th><th>Total</th><th></th></tr></thead><tbody id="rows"></tbody></table>
+<p style="margin:14px 0 36px"><a class="btn g sm" href="catalogue.html">← Continue shopping</a></p>
+
+<div class="card" id="checkout"><div class="eyebrow">Checkout</div><h3>Order Details</h3>
+<p class="note" style="margin-top:0">Fields marked * are required. On placing the order, an order e-mail is prepared for our team with a copy to you.</p>
+<form id="orderform" novalidate>
+<div class="row2"><label>Full name *<input name="name" required autocomplete="name"></label><label>E-mail *<input name="email" type="email" required autocomplete="email"></label></div>
+<div class="row2"><label>Phone / WhatsApp *<input name="phone" type="tel" required autocomplete="tel"></label><label>Institution / Organisation <small>(optional)</small><input name="org" autocomplete="organization"></label></div>
+<label>Delivery address *<textarea name="address" rows="2" required autocomplete="street-address"></textarea></label>
+<div class="row2"><label>City *<input name="city" required autocomplete="address-level2"></label><label>State *<input name="state" required autocomplete="address-level1"></label></div>
+<div class="row2"><label>PIN code *<input name="pin" required inputmode="numeric" pattern="[0-9]{6}" autocomplete="postal-code"></label><label>Payment method *<select name="payment" required><option value="Bank transfer / UPI (details sent with confirmation)">Bank transfer / UPI (details sent with confirmation)</option><option value="Pay on invoice (institutions only)">Pay on invoice (institutions only)</option></select></label></div>
+<label>Order note <small>(optional)</small><textarea name="note" rows="2" placeholder="Purchase order number, delivery instructions, inspection copy request…"></textarea></label>
+<label class="chk" style="display:flex;align-items:center;gap:10px;font-weight:400"><input type="checkbox" name="agree" required style="width:auto"> I have read the <a href="policies.html#terms" style="color:var(--amber);font-weight:600">terms and conditions</a> and the <a href="policies.html#shipping" style="color:var(--amber);font-weight:600">shipping policy</a>.</label>
+<p class="note" id="formerr" style="color:var(--bad);display:none;margin:0"></p>
+<button class="btn a" type="submit" id="place">Place Order</button>
+</form></div>
+</div>
+<aside class="summary card">
+<h3>Order Summary</h3>
+<div class="line"><span>Items</span><span id="s-items"></span></div>
+<div class="line"><span>Subtotal</span><span id="s-sub"></span></div>
+<div class="line"><span>Shipping</span><span id="s-ship"></span></div>
+<div class="line total"><span>Total</span><span id="s-total"></span></div>
+<p class="note" id="s-note"></p>
+<a class="btn n full" href="#checkout">Proceed to Checkout</a>
+<p class="note" style="margin-bottom:0">Payment is collected after our team confirms stock and dispatch date. No payment is taken on this website.</p>
+</aside>
+</div>
+
+<div id="done" class="card ok-panel" style="display:none">
+<div class="tick">✓</div><h2 style="font-size:30px">Thank you. Your order has been placed.</h2>
+<p>Order reference <b id="d-id"></b>. <span id="d-how"></span></p>
+<p class="note">If your e-mail application did not open, use the buttons below to send the order details to <a data-mail="adminEmail" data-site="adminEmail" style="color:var(--amber);font-weight:600"></a>.</p>
+<p><a class="btn a" id="d-mail" href="#">Open Order E-mail</a> <button class="btn g" id="d-copy">Copy Order Details</button> <a class="btn g" href="catalogue.html">Continue Shopping</a></p>
+<pre id="d-text"></pre>
+</div>
+</div></section></main>
+
+<footer><div class="wrap"><div class="grid">
+<div><h4>Indira Publishers and Book Distributors</h4><p>An academic and educational publishing house. We publish carefully edited textbooks, practice books and workbooks, and distribute them to schools, colleges, libraries and readers across India.</p><p data-site="address"></p></div>
+<div><h4>Catalogue</h4><a href="catalogue.html">All Titles</a><a href="catalogue.html?collection=Higher%20Education">Higher Education</a><a href="catalogue.html?collection=School%20Education">School Education</a><a href="catalogue.html?collection=Test%20Prep">Test Prep</a><a href="catalogue.html?collection=Academic%20Self-Help">Academic Self-Help</a></div>
+<div><h4>Company</h4><a href="about.html">About Us</a><a href="about.html#network">Our Network</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a></div>
+<div><h4>Help</h4><a href="cart.html">Cart &amp; Checkout</a><a href="policies.html#shipping">Shipping &amp; Returns</a><a href="policies.html#privacy">Privacy Policy</a><a href="policies.html#terms">Terms &amp; Conditions</a></div>
+</div><div class="copy"><span>© <span data-site="year"></span> Indira Publishers and Book Distributors. All rights reserved.</span><span>All prices in Indian Rupees (INR), inclusive of applicable taxes.</span></div></div></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/catalogue.js"></script>
+<script src="assets/js/app.js"></script>
+
+<script>
+(function(){var IP=window.IP,Cart=IP.Cart,S=window.SITE;
+function render(){var it=Cart.items(),done=IP.$('#done').style.display!=='none';IP.$('#empty').style.display=(it.length||done)?'none':'';IP.$('#cartgrid').style.display=it.length?'':'none';
+IP.$('#rows').innerHTML=it.map(function(i){var b=i.book;return '<tr><td><div class="item"><a href="book.html?id='+b.id+'"><img src="'+b.thumb+'" alt=""></a><div><b><a href="book.html?id='+b.id+'">'+IP.esc(b.title)+'</a></b><small>'+IP.esc(b.author)+' · '+b.id+'</small></div></div></td><td data-l="Price">'+IP.money(b.price)+'</td><td data-l="Quantity"><div class="qty"><button type="button" data-q="'+b.id+'" data-d="-1" aria-label="Decrease">−</button><input type="number" min="1" max="99" value="'+i.qty+'" data-set="'+b.id+'" aria-label="Quantity"><button type="button" data-q="'+b.id+'" data-d="1" aria-label="Increase">+</button></div></td><td data-l="Total"><b>'+IP.money(i.line)+'</b></td><td><button class="rm" data-rm="'+b.id+'">Remove</button></td></tr>'}).join('');
+var n=Cart.count(),sub=Cart.subtotal(),sh=Cart.shipping();IP.$('#s-items').textContent=n+(n===1?' item':' items');IP.$('#s-sub').textContent=IP.money(sub);IP.$('#s-ship').textContent=sh?IP.money(sh):'Free';IP.$('#s-total').textContent=IP.money(Cart.total());
+IP.$('#s-note').textContent=sh?'Add '+IP.money(S.shipping.freeAbove-sub)+' more for free shipping.':'Free shipping applied.'}
+document.addEventListener('click',function(e){var t=e.target.closest('[data-q]');if(t){var c=Cart.read();Cart.set(t.dataset.q,(c[t.dataset.q]||0)+(+t.dataset.d));render();return}
+t=e.target.closest('[data-rm]');if(t){Cart.remove(t.dataset.rm);render()}});
+document.addEventListener('change',function(e){var t=e.target.closest('[data-set]');if(t){Cart.set(t.dataset.set,+t.value||1);render()}});
+IP.$('#orderform').onsubmit=function(e){e.preventDefault();var f=this,err=IP.$('#formerr');err.style.display='none';
+if(!Cart.count()){err.textContent='Your cart is empty.';err.style.display='';return}
+if(!f.checkValidity()){err.textContent='Please complete all required fields correctly (PIN code must be 6 digits).';err.style.display='';var bad=f.querySelector(':invalid');if(bad)bad.focus();return}
+IP.$('#place').disabled=true;IP.$('#place').textContent='Placing order…';
+IP.placeOrder(f,function(o,how){IP.$('#cartgrid').style.display='none';IP.$('#empty').style.display='none';var d=IP.$('#done');d.style.display='';
+IP.$('#d-id').textContent=o.id;IP.$('#d-how').textContent=how==='sent'?'A copy of the order has been sent to our team and we will confirm it shortly.':'Your e-mail application should now be open with the order addressed to our team. Please press Send to complete the order.';
+var subject='Order '+o.id+' – '+o.name+' ('+IP.money(o.total)+')';IP.$('#d-mail').href='mailto:'+S.adminEmail+'?cc='+encodeURIComponent(o.email)+'&subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(o.text);
+IP.$('#d-text').textContent=o.text;IP.$('#d-copy').onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(o.text).then(function(){IP.toast('Order details copied.')})};
+d.scrollIntoView({behavior:'smooth'});render()})};
+render();
+})();
+</script>
+</body></html>

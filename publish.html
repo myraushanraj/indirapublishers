@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Publish with Us · Indira Publishers and Book Distributors</title>
+<meta name="description" content="Submit a book proposal to Indira Publishers. We publish textbooks, practice books and workbooks for schools, colleges and competitive examinations.">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="top"><div class="wrap"><span>✉ <a data-mail="infoEmail" data-site="infoEmail"></a> &nbsp;·&nbsp; ☎ <a data-tel data-site="phone"></a></span><span><a href="publish.html">For Authors</a> &nbsp;·&nbsp; <a href="cart.html">Cart (<span data-cart-count>0</span>)</a></span></div></div>
+<header><div class="wrap">
+<a class="logo" href="index.html" aria-label="Indira Publishers home"><svg viewBox="500 85 200 185" aria-hidden="true"><circle cx="600" cy="114" r="22" fill="#f5a623"/><path fill="var(--head)" d="M516 138l79 18v103l-79-19zM606 156l79-18v102l-79 19z"/></svg><span><b>INDIRA</b><small>PUBLISHERS</small></span></a>
+<button id="burger" aria-label="Menu">☰</button>
+<nav id="nav"><a href="index.html">Home</a><a href="catalogue.html">Catalogue</a><a href="about.html">About Us</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a><a class="cartlink" href="cart.html">Cart <span class="badge" data-cart-count data-hide-zero>0</span></a><a class="btn a" href="catalogue.html">Browse Books</a></nav>
+</div></header>
+<div class="banner"><div class="wrap"><div class="crumb"><a href="index.html">Home</a> <span>›</span> Publish with Us</div><h1>Publish with Us</h1><p>We welcome proposals from teachers, researchers and professionals who wish to write for students.</p></div></div>
+<main>
+<section><div class="wrap">
+<div class="eyebrow">What We Publish</div><h2 class="rv">Books with a Defined Reader</h2>
+<p class="sub rv">We commission books that serve a named course, class or examination, and that teach by working through the problems a student will actually face.</p>
+<div class="grid quotes">
+<div class="q rv"><h3>Higher Education</h3><p>Undergraduate and postgraduate textbooks in commerce, management, mathematics, engineering, science, computing and law.</p></div>
+<div class="q rv"><h3>School Education</h3><p>Practice books and workbooks for Classes 7 to 10 in mathematics, science and financial literacy.</p></div>
+<div class="q rv"><h3>Test Preparation &amp; Study Skills</h3><p>Original practice material for JEE Main, CUET UG and CLAT UG, and practical workbooks on study routines, retention and academic writing.</p></div>
+</div></div></section>
+
+<section class="alt"><div class="wrap">
+<div class="eyebrow">Process</div><h2 class="rv">From Proposal to Publication</h2>
+<div class="grid steps" style="margin-top:36px">
+<div class="step rv"><h3>Submit</h3><p>Send a short proposal with a chapter outline and a sample chapter using the form below.</p></div>
+<div class="step rv"><h3>Review</h3><p>Our editors and subject reviewers evaluate the proposal and respond, normally within six weeks.</p></div>
+<div class="step rv"><h3>Produce</h3><p>Copy-editing, typesetting, cover design and printing to an agreed schedule, with proofs for your approval.</p></div>
+<div class="step rv"><h3>Distribute</h3><p>Listing in our catalogue, marketing to institutions and supply through our trade network.</p></div>
+</div></div></section>
+
+<section id="proposal"><div class="wrap"><div class="grid contact">
+<div class="rv prose"><div class="eyebrow">Submission Guidelines</div><h2>What to Include</h2>
+<ul>
+<li><b>Working title and subtitle</b></li>
+<li><b>The course, class or examination</b> the book serves, and the level of preparation it assumes</li>
+<li><b>A chapter outline</b> with one or two lines per chapter</li>
+<li><b>A sample chapter</b> showing your approach to worked examples and practice</li>
+<li><b>Competing titles</b> and how yours differs</li>
+<li><b>A brief author biography</b> with teaching and professional experience</li>
+<li><b>Expected length and delivery date</b> of the complete manuscript</li>
+</ul>
+<p>Please send the proposal as a single PDF or Word document. We acknowledge every proposal and respond to each one. Manuscripts are not returned, so please keep a copy.</p>
+<p class="note">Author credits shown in the catalogue are confirmed with each author before publication.</p>
+</div>
+<div class="card rv"><h3>Proposal Form</h3>
+<form id="pform" novalidate>
+<label>Your name *<input name="name" required></label>
+<div class="row2"><label>E-mail *<input name="email" type="email" required></label><label>Phone<input name="phone" type="tel"></label></div>
+<label>Institution / Affiliation<input name="org"></label>
+<label>Working title *<input name="title" required></label>
+<label>Intended collection *<select name="collection" required><option value="">Select…</option><option>Higher Education</option><option>School Education</option><option>Test Prep</option><option>Academic Self-Help</option></select></label>
+<label>Course, class or examination served *<input name="audience" required placeholder="e.g. B.Com Year 2 · Class 10 CBSE · CUET UG"></label>
+<label>Brief description and chapter outline *<textarea name="outline" rows="6" required></textarea></label>
+<p class="note">After pressing Submit, your e-mail application opens with the proposal addressed to our editorial team. Attach the sample chapter before sending.</p>
+<p class="note" id="perr" style="color:var(--bad);display:none;margin:0"></p>
+<button class="btn a" type="submit">Submit Proposal</button>
+</form></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><div class="grid">
+<div><h4>Indira Publishers and Book Distributors</h4><p>An academic and educational publishing house. We publish carefully edited textbooks, practice books and workbooks, and distribute them to schools, colleges, libraries and readers across India.</p><p data-site="address"></p></div>
+<div><h4>Catalogue</h4><a href="catalogue.html">All Titles</a><a href="catalogue.html?collection=Higher%20Education">Higher Education</a><a href="catalogue.html?collection=School%20Education">School Education</a><a href="catalogue.html?collection=Test%20Prep">Test Prep</a><a href="catalogue.html?collection=Academic%20Self-Help">Academic Self-Help</a></div>
+<div><h4>Company</h4><a href="about.html">About Us</a><a href="about.html#network">Our Network</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a></div>
+<div><h4>Help</h4><a href="cart.html">Cart &amp; Checkout</a><a href="policies.html#shipping">Shipping &amp; Returns</a><a href="policies.html#privacy">Privacy Policy</a><a href="policies.html#terms">Terms &amp; Conditions</a></div>
+</div><div class="copy"><span>© <span data-site="year"></span> Indira Publishers and Book Distributors. All rights reserved.</span><span>All prices in Indian Rupees (INR), inclusive of applicable taxes.</span></div></div></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/catalogue.js"></script>
+<script src="assets/js/app.js"></script>
+
+<script>
+IP.$('#pform').onsubmit=function(e){e.preventDefault();var err=IP.$('#perr');if(!this.checkValidity()){err.textContent='Please complete the required fields.';err.style.display='';return}err.style.display='none';
+IP.mailForm(this,SITE.infoEmail,'Book proposal: '+this.elements.title.value.trim(),[['Name','name'],['E-mail','email'],['Phone','phone'],['Institution','org'],['Working title','title'],['Collection','collection'],['Audience','audience'],['Outline','outline']]);IP.toast('Your e-mail application should now be open. Attach the sample chapter and send.')};
+</script>
+</body></html>
