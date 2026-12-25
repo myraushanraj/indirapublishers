@@ -9,7 +9,7 @@ Open `index.html` in a browser, or upload the whole `website/` folder to any sta
 |---|---|
 | `index.html` | Home: hero, collections, about, network, publish |
 | `catalogue.html` | All 30 titles; `?collection=Test%20Prep` shows one collection |
-| `book.html?id=IP-001` | Book details, table of contents, Enquiry Now button |
+| `book.html?id=IP-001` | Book details, table of contents, Enquire Now button |
 | `about.html`, `publish.html`, `contact.html`, `policies.html` | Company pages |
 
 ## Edit these files
@@ -23,7 +23,7 @@ Open `index.html` in a browser, or upload the whole `website/` folder to any sta
 - `assets/css/style.css` – theme (colours, fonts and sizes match the approved prototype).
 
 ## How enquiries reach you (front-end only)
-Every "Enquiry Now" button opens a popup with the phone, e-mail and WhatsApp details and a form
+Every "Enquire Now" button opens a popup with the phone, e-mail and WhatsApp details and a form
 (name, e-mail, contact, comment). The visitor chooses "Send by E-mail" or "Send on WhatsApp";
 their own app opens with the enquiry filled in, and they press Send.
 

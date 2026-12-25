@@ -13,7 +13,7 @@
 <header><div class="wrap">
 <a class="logo" href="index.html" aria-label="Indira Publishers home"><svg viewBox="500 85 200 185" aria-hidden="true"><circle cx="600" cy="114" r="22" fill="#f5a623"/><path fill="var(--head)" d="M516 138l79 18v103l-79-19zM606 156l79-18v102l-79 19z"/></svg><span><b>INDIRA</b><small>PUBLISHERS</small></span></a>
 <button id="burger" aria-label="Menu">☰</button>
-<nav id="nav"><a href="index.html">Home</a><a href="catalogue.html">Catalogue</a><a href="about.html">About Us</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a><button type="button" class="btn a" data-enquire>Enquiry Now</button></nav>
+<nav id="nav"><a href="index.html">Home</a><a href="catalogue.html">Catalogue</a><a href="about.html">About Us</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a><button type="button" class="btn a" data-enquire>Enquire Now</button></nav>
 </div></header>
 
 <main id="home">
@@ -22,7 +22,7 @@
 <div class="eyebrow">Academic and Educational Publishing</div>
 <h1>Every great idea deserves a <em>book</em>.</h1>
 <p>Indira Publishers and Book Distributors publishes carefully edited textbooks, practice books and workbooks for schools, colleges and competitive examinations, and delivers them to institutions and readers across India.</p>
-<button type="button" class="btn a" data-enquire>Enquiry Now</button> <a class="btn o" href="publish.html">Publish with Us</a>
+<button type="button" class="btn a" data-enquire>Enquire Now</button> <a class="btn o" href="publish.html">Publish with Us</a>
 <div class="badges"><div><b>3000+</b><span>Titles</span></div><div><b id="st-subj">14</b><span>Subjects</span></div></div>
 </div>
 <div class="shelf" id="hs"></div>
@@ -82,8 +82,7 @@
 
 <footer><div class="wrap"><div class="grid">
 <div><h4>Indira Publishers and Book Distributors</h4><p>An academic and educational publishing house. We publish carefully edited textbooks, practice books and workbooks, and distribute them to schools, colleges, libraries and readers across India.</p></div>
-<div><h4>Catalogue</h4><a href="catalogue.html">All Titles</a><a href="catalogue.html?collection=Higher%20Education">Higher Education</a><a href="catalogue.html?collection=School%20Education">School Education</a><a href="catalogue.html?collection=Test%20Prep">Test Prep</a><a href="catalogue.html?collection=Academic%20Self-Help">Academic Self-Help</a></div>
-<div><h4>Help</h4><a href="about.html">About Us</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a><a href="contact.html" data-enquire>Enquiry Now</a><a href="policies.html#privacy">Privacy Policy</a></div>
+<div class="flinks"><a href="about.html">About Us</a><a href="publish.html">Publish with Us</a><a href="contact.html">Contact</a><a href="contact.html" data-enquire>Enquire Now</a><a href="policies.html#privacy">Privacy Policy</a></div>
 </div><div class="copy"><span>© <span data-site="year"></span> Indira Publishers and Book Distributors. All rights reserved.</span></div></div></footer>
 <script src="assets/js/config.js"></script>
 <script src="assets/js/catalogue.js"></script>
@@ -99,8 +98,7 @@ var subj={};B.forEach(function(b){subj[b.subject]=1});IP.$('#st-subj').textConte
 /* marquee */
 var w=C.map(function(c){return c.key}).concat(Object.keys(subj).slice(0,6)),h='';for(var k=0;k<3;k++)w.forEach(function(x){h+='<span>'+x+'</span>'});IP.$('#mq').innerHTML=h+h;
 /* collections */
-IP.$('#cats').innerHTML=C.map(function(c){var n=B.filter(function(b){return b.collection===c.key}).length;
-return '<a class="cat rv" href="catalogue.html?collection='+encodeURIComponent(c.key)+'"><span class="badge count">'+n+' titles</span><div class="pics">'+c.covers.map(function(id){return '<img src="assets/images/covers-thumb/'+id+'.jpg" alt="" loading="lazy">'}).join('')+'</div><div class="body"><h3>'+c.key+'</h3><p>'+c.blurb+'</p><span class="more">Browse collection →</span></div></a>'}).join('');
+IP.$('#cats').innerHTML=C.map(function(c){return '<a class="cat rv" href="catalogue.html?collection='+encodeURIComponent(c.key)+'"><div class="pics">'+c.covers.map(function(id){return '<img src="assets/images/covers-thumb/'+id+'.jpg" alt="" loading="lazy">'}).join('')+'</div><div class="body"><h3>'+c.key+'</h3><p>'+c.blurb+'</p><span class="more">Browse collection →</span></div></a>'}).join('');
 })();
 </script>
 </body></html>

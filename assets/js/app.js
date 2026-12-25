@@ -27,7 +27,7 @@
       '<h3><a href="book.html?id=' + b.id + '">' + esc(b.title) + '</a></h3>' +
       '<span class="au">' + esc(b.author) + '</span>' +
       '<div class="aud">' + esc(b.audience) + '</div>' +
-      '<div class="act"><button type="button" class="btn a" data-enquire="' + b.id + '">Enquiry Now</button><a class="btn g" href="book.html?id=' + b.id + '">Details</a></div>' +
+      '<div class="act"><button type="button" class="btn a" data-enquire="' + b.id + '">Enquire Now</button><a class="btn g" href="book.html?id=' + b.id + '">Details</a></div>' +
       '</div></article>';
   }
 
@@ -67,7 +67,7 @@
     dlg = document.createElement("dialog"); dlg.className = "enq"; dlg.setAttribute("aria-labelledby", "enq-t");
     var tel = S.phone.replace(/[^+\d]/g, "");
     dlg.innerHTML = '<button type="button" class="x" aria-label="Close">×</button>' +
-      '<div class="info"><h3 id="enq-t">Enquiry Now</h3><p>Contact us directly, or send the form and our team will reply.</p>' +
+      '<div class="info"><h3 id="enq-t">Enquire Now</h3><p>Contact us directly, or send the form and our team will reply.</p>' +
       '<dl><dt>Phone</dt><dd><a href="tel:' + tel + '">' + esc(S.phone) + '</a></dd>' +
       '<dt>E-mail</dt><dd><a href="mailto:' + esc(S.infoEmail) + '">' + esc(S.infoEmail) + '</a></dd>' +
       '<dt>WhatsApp</dt><dd><a id="enq-wa" target="_blank" rel="noopener">' + esc(S.whatsapp) + '</a></dd></dl></div>' +

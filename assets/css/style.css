@@ -39,7 +39,6 @@ nav{display:flex;gap:2px;font:500 14px Inter,sans-serif;align-items:center}
 nav a{padding:8px 12px;border-radius:8px;position:relative}nav a:hover{color:var(--amber)}
 nav a.active{color:var(--amber)}
 nav .btn{padding:9px 20px;margin-left:8px;color:#1b1a3a}
-.badge{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--amber);color:#1b1a3a;font:700 11px Inter,sans-serif}
 #burger{display:none;background:none;border:0;font-size:26px;color:var(--ink);cursor:pointer}
 /* hero */
 .hero{position:relative;background:radial-gradient(circle at 80% 20%,#3a34b8 0,transparent 45%),linear-gradient(160deg,var(--hero1),var(--hero2));color:#fff;padding:90px 0 110px;overflow:hidden}
@@ -77,7 +76,6 @@ nav .btn{padding:9px 20px;margin-left:8px;color:#1b1a3a}
 .cat .pics img:nth-child(2){transform:translateY(0)}
 .cat .body{padding:22px 22px 24px}
 .cat h3{font-size:19px}.cat p{font-size:14px;color:var(--mut);margin:0 0 12px}.cat .more{font:600 13px Inter;color:var(--amber)}
-.cat .count{position:absolute;top:14px;right:14px;z-index:2}
 .books{grid-template-columns:repeat(4,1fr);gap:22px}
 .book{background:var(--surf);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:.3s;position:relative}
 .book:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(30,27,107,.18)}
@@ -183,8 +181,9 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--amber)}
 .prose p{margin:0 0 16px}.prose ul{padding-left:20px;color:var(--mut)}.prose li{margin-bottom:6px}
 .policy h2{font-size:26px;margin-top:40px}.policy h2:first-child{margin-top:0}
 footer{background:var(--hero2);color:#cfcdee;padding:56px 0 24px;font-size:14px}
-footer .grid{grid-template-columns:2fr 1fr 1fr;gap:22px 48px}
+footer .grid{grid-template-columns:3fr 1fr;gap:26px 48px}
 footer h4{color:#fff;margin:0 0 10px;font-family:Inter,sans-serif;font-size:15px}footer a{display:block;opacity:.8;padding:2px 0}footer a:hover{opacity:1;color:var(--amber)}
+footer .flinks a{color:#fff;font-weight:600;opacity:1}footer .flinks a:hover{color:var(--amber)}
 footer p{margin:0 0 10px;opacity:.85}
 .copy{border-top:1px solid #2d2a6a;margin-top:30px;padding-top:16px;font-size:12px;opacity:.7;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .rv{opacity:0;transform:translateY(28px);transition:.7s}.rv.in{opacity:1;transform:none}
