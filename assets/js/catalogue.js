@@ -1,5 +1,5 @@
 /* Indira Publishers – catalogue data (generated from Indira_Publishers_Approved_Catalogue.xlsx)
-   NOTE: price, pages, binding and year are placeholders. Edit them per title here. ISBN is blank until assigned. */
+   NOTE: pages, binding and year are placeholders. Edit them per title here. ISBN is blank until assigned. */
 window.CATALOGUE = [
  {
   "id": "IP-001",
@@ -28,7 +28,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-001.jpg",
   "thumb": "assets/images/covers-thumb/IP-001.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -59,7 +58,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-002.jpg",
   "thumb": "assets/images/covers-thumb/IP-002.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -89,7 +87,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-003.jpg",
   "thumb": "assets/images/covers-thumb/IP-003.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -119,7 +116,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-004.jpg",
   "thumb": "assets/images/covers-thumb/IP-004.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -149,7 +145,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-005.jpg",
   "thumb": "assets/images/covers-thumb/IP-005.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -180,7 +175,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-006.jpg",
   "thumb": "assets/images/covers-thumb/IP-006.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -210,7 +204,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-007.jpg",
   "thumb": "assets/images/covers-thumb/IP-007.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -241,7 +234,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-008.jpg",
   "thumb": "assets/images/covers-thumb/IP-008.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -272,7 +264,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-009.jpg",
   "thumb": "assets/images/covers-thumb/IP-009.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -302,7 +293,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-010.jpg",
   "thumb": "assets/images/covers-thumb/IP-010.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -332,7 +322,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-011.jpg",
   "thumb": "assets/images/covers-thumb/IP-011.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -362,7 +351,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-012.jpg",
   "thumb": "assets/images/covers-thumb/IP-012.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -392,7 +380,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-013.jpg",
   "thumb": "assets/images/covers-thumb/IP-013.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -422,7 +409,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-014.jpg",
   "thumb": "assets/images/covers-thumb/IP-014.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -452,7 +438,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-015.jpg",
   "thumb": "assets/images/covers-thumb/IP-015.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -482,7 +467,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-016.jpg",
   "thumb": "assets/images/covers-thumb/IP-016.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -513,7 +497,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-019.jpg",
   "thumb": "assets/images/covers-thumb/IP-019.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -543,7 +526,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-020.jpg",
   "thumb": "assets/images/covers-thumb/IP-020.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -573,7 +555,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-021.jpg",
   "thumb": "assets/images/covers-thumb/IP-021.jpg",
-  "price": 495,
   "pages": 320,
   "binding": "Paperback",
   "year": 2026
@@ -603,7 +584,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-027.jpg",
   "thumb": "assets/images/covers-thumb/IP-027.jpg",
-  "price": 295,
   "pages": 208,
   "binding": "Paperback",
   "year": 2026
@@ -633,7 +613,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-029.jpg",
   "thumb": "assets/images/covers-thumb/IP-029.jpg",
-  "price": 295,
   "pages": 208,
   "binding": "Paperback",
   "year": 2026
@@ -663,7 +642,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-030.jpg",
   "thumb": "assets/images/covers-thumb/IP-030.jpg",
-  "price": 295,
   "pages": 208,
   "binding": "Paperback",
   "year": 2026
@@ -693,7 +671,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-034.jpg",
   "thumb": "assets/images/covers-thumb/IP-034.jpg",
-  "price": 295,
   "pages": 208,
   "binding": "Paperback",
   "year": 2026
@@ -723,7 +700,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-035.jpg",
   "thumb": "assets/images/covers-thumb/IP-035.jpg",
-  "price": 395,
   "pages": 256,
   "binding": "Paperback",
   "year": 2026
@@ -754,7 +730,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-037.jpg",
   "thumb": "assets/images/covers-thumb/IP-037.jpg",
-  "price": 395,
   "pages": 256,
   "binding": "Paperback",
   "year": 2026
@@ -784,7 +759,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-039.jpg",
   "thumb": "assets/images/covers-thumb/IP-039.jpg",
-  "price": 395,
   "pages": 256,
   "binding": "Paperback",
   "year": 2026
@@ -814,7 +788,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-042.jpg",
   "thumb": "assets/images/covers-thumb/IP-042.jpg",
-  "price": 395,
   "pages": 256,
   "binding": "Paperback",
   "year": 2026
@@ -843,7 +816,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-045.jpg",
   "thumb": "assets/images/covers-thumb/IP-045.jpg",
-  "price": 249,
   "pages": 176,
   "binding": "Paperback",
   "year": 2026
@@ -872,7 +844,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-046.jpg",
   "thumb": "assets/images/covers-thumb/IP-046.jpg",
-  "price": 249,
   "pages": 176,
   "binding": "Paperback",
   "year": 2026
@@ -902,7 +873,6 @@ window.CATALOGUE = [
   ],
   "cover": "assets/images/covers/IP-047.jpg",
   "thumb": "assets/images/covers-thumb/IP-047.jpg",
-  "price": 249,
   "pages": 176,
   "binding": "Paperback",
   "year": 2026

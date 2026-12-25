@@ -7,26 +7,18 @@ window.SITE = {
   shortName: "Indira Publishers",
   tagline: "Academic and Educational Publishing",
 
-  /* TODO: replace the placeholders below with the real details */
-  adminEmail: "orders@example.com",     // order notifications are sent HERE
-  infoEmail:  "info@example.com",       // general enquiries / contact form
-  phone:      "+91 00000 00000",
-  whatsapp:   "+91 00000 00000",
-  address:    ["[Street address]", "[City, State – PIN]", "India"],
+  infoEmail:  "info@indirapublishers.in",  // all enquiries and forms are sent HERE
+  phone:      "+91 99102 50224",
+  whatsapp:   "+91 99102 50224",         // used for every WhatsApp link and the floating button
+  /* TODO: add the address, and replace the hours and social links with the real details */
+  address:    [],   // e.g. ["12 Example Road", "New Delhi - 110001", "India"]; shown on the Contact page once filled
   hours:      "Monday to Saturday, 10:00 – 18:00 IST",
-  gstin:      "",                       // optional, shown on the order e-mail if filled
   social: { facebook: "#", instagram: "#", linkedin: "#", youtube: "#" },
 
-  /* Commerce */
-  currency: "₹",
-  shipping: { flat: 60, freeAbove: 999 },   // flat shipping charge; free above this subtotal
-  orderPrefix: "IP",
-
-  /* Optional: an HTML-form mail relay such as https://formsubmit.co/ajax/<your e-mail>
-     When set, the order is POSTed there and the admin receives it without the
-     customer's mail client. When blank, the site opens the customer's mail client
-     with a pre-filled order e-mail addressed to adminEmail (pure front-end). */
-  orderEndpoint: ""
+  /* Optional: a form-to-e-mail relay such as https://formsubmit.co/ajax/<your e-mail>
+     When set, the enquiry popup sends straight to you. When blank, it opens the
+     visitor's own e-mail app with the enquiry filled in, and they press Send. */
+  enquiryEndpoint: ""
 };
 
 /* Collections shown on the home page and used for catalogue filters */
