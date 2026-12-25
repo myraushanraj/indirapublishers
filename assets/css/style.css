@@ -29,6 +29,10 @@ h3{font-size:19px}
 .top{background:var(--hero2);color:#d8d6f0;font-size:13px}
 .top .wrap{display:flex;justify-content:space-between;padding-block:8px;gap:10px;flex-wrap:wrap}
 .top a:hover{color:var(--amber)}
+.top .reach{display:flex;gap:22px}
+.top .reach a{display:inline-flex;align-items:center;gap:7px}
+.top svg{width:15px;height:15px;flex:none;fill:currentColor;color:var(--amber)}
+.top .short{display:none}
 header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;position:relative}
 .logo{display:flex;align-items:center;gap:10px}
@@ -200,4 +204,11 @@ section{padding:60px 0}
 #burger{display:block}
 nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;padding:12px 20px 20px;border-bottom:1px solid var(--line)}
 nav.open{display:flex}nav .btn{text-align:center;margin:8px 0 0}}
-@media(max-width:600px){.enq[open]{grid-template-columns:1fr}.enq .info{padding:22px 20px}.enq .info p{display:none}.enq dt{margin-top:10px}.enq form{padding:20px}.enq form>label:first-of-type{padding-right:0}.toast{bottom:88px;width:calc(100% - 40px);justify-content:center}.books{grid-template-columns:repeat(2,1fr);gap:14px}.book .body{padding:12px}.book .act{flex-direction:column}.row2{grid-template-columns:1fr}.pillars,.stats .grid,.steps,footer .grid{grid-template-columns:1fr}.book .pic img{width:78%}}
+@media(max-width:600px){
+.top .authors,.top .full{display:none}.top .short{display:inline}
+.top .wrap{padding-block:0}
+.top .reach{flex:1;gap:0}
+.frame .stack{gap:8px;width:100%;justify-content:center}.frame .stack img{width:28%}.frame .stack img:nth-child(2){width:35%}
+.top .reach a{flex:1 1 auto;justify-content:center;min-height:40px;font-weight:600;color:#fff}
+.top .reach a+a{border-left:1px solid rgba(255,255,255,.14)}
+.enq[open]{grid-template-columns:1fr}.enq .info{padding:22px 20px}.enq .info p{display:none}.enq dt{margin-top:10px}.enq form{padding:20px}.enq form>label:first-of-type{padding-right:0}.toast{bottom:88px;width:calc(100% - 40px);justify-content:center}.books{grid-template-columns:repeat(2,1fr);gap:14px}.book .body{padding:12px}.book .act{flex-direction:column}.row2{grid-template-columns:1fr}.pillars,.stats .grid,.steps,footer .grid{grid-template-columns:1fr}.book .pic img{width:78%}}
