@@ -33,3 +33,7 @@ Optional: set `enquiryEndpoint` in `config.js` to a form-to-e-mail relay such as
 
 To open the popup from any new button, add `data-enquire`, e.g. `data-enquire="IP-001"` or
 `data-enquire="Bulk order"`.
+
+## After editing a CSS or JS file
+The pages load these files as `style.css?v=...`. Change the `v` value in every page when you edit
+one, otherwise returning visitors may see the new page with the old, saved styles.
